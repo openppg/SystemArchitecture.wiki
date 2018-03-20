@@ -3,8 +3,9 @@
 The goal of this architecture is to minimize the number of PCBs we need to design/make for this project, maximize flight safety and also to minimize the number of wires that need to run from the throttle to the system.  In this architecture there are 3 boards we need to make (colored orange):
 * Battery Management System (BMS)
   * based on the TI [bq76940 chipset](http://www.ti.com/lit/ds/symlink/bq76940.pdf)
+    * we'll use the [bq7694003](https://www.digikey.ca/product-detail/en/texas-instruments/BQ7694003DBT/296-37789-5-ND/4842191) from Digikey - which has the 3v3 LDO and CRCs
   * XT150
-  * JST XH for balancing port
+  * JST XH for balancing port - again from digikey [JST XH 7 position](https://www.digikey.ca/product-detail/en/jst-sales-america-inc/B7B-XH-A-LF-SN/455-2252-ND/1651050) - 1 the top and 1 for the bottom 6S packs
 * Flight Controller (FC)
   * need to pick the microcontroller.  Probably an arduino so it's easy for everyone.  I'm liking the Teensy 3.5 or 3.6 since they support multiple UARTs, which will be important for ESC RPM feedback.
 * Throttle Module
