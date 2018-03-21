@@ -1,0 +1,3 @@
+The overall system wiring architecture will look something like follows for the main power bus:
+
+![](https://github.com/openppg/SystemArchitecture/blob/master/Wiring Layout.png)
