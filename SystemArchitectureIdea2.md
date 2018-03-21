@@ -13,7 +13,7 @@ The goal of this architecture is to minimize the number of PCBs we need to desig
   * need to control the [Hobbywing XRotor Pro 80A-HV-V3 ESC](http://www.helipal.com/hobbywing-xrotor-pro-80a-hv-v3-esc.html) -- NEED MANUAL
 * Throttle Module
   * two main components on the i2c bus
-    * [AD5593R](http://www.analog.com/media/en/technical-documentation/data-sheets/AD5593R.pdf) as general purpose I2C ADC/GPIO to drive all I/O and read the potentiometer
+    * [AD5593R](http://www.analog.com/media/en/technical-documentation/data-sheets/AD5593R.pdf) as general purpose I2C ADC/GPIO to drive all I/O and read the [linear potentiometer](http://ecatalog.beisensors.com/viewitems/linear-position-sensors/linear-position-sensor-9600-series-compact-spri)
     * Or use the [Adafruit 3657](https://www.digikey.ca/product-detail/en/adafruit-industries-llc/3657/1528-2441-ND/7902336) [manual](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-seesaw-atsamd09-breakout.pdf)
     * The screen, something like this [OLED module from banggood](https://www.banggood.com/0_96-Inch-4Pin-Blue-Yellow-IIC-I2C-OLED-Display-Module-For-Arduino-p-969144.html?rmmds=search&cur_warehouse=CN)
 
